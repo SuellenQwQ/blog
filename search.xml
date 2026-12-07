@@ -1,6 +1,111 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>付费在福州cp打工</title>
+    <url>/posts/fuzhou-cp-work/</url>
+    <content><![CDATA[<p>付费在福州cp打工。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>日常</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>bug-hunting-kit：给自己的代码做一次体检</title>
+    <url>/posts/bug-hunting-kit/</url>
+    <content><![CDATA[<p>写代码久了会发现，很多低级问题总是反复出现：硬编码的密钥、随手 <code>eval</code>、把异常吞掉、用不安全的临时文件……</p>
+<p><code>bug-hunting-kit</code> 想做的事很简单：在运行之前，先把这些危险写法扫出来。</p>
+<span id="more"></span>
+
+<h2 id="设计思路"><a href="#设计思路" class="headerlink" title="设计思路"></a>设计思路</h2><h3 id="用编号管理规则"><a href="#用编号管理规则" class="headerlink" title="用编号管理规则"></a>用编号管理规则</h3><p>每条规则都有固定的编号（目前是 <code>W001</code>–<code>W006</code>），输出时直接告诉你命中的是哪一条：</p>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">W001  high   src/config.py:12  疑似硬编码密钥</span><br><span class="line">W003  medium src/utils.py:88   使用了 eval()</span><br></pre></td></tr></table></figure>
+
+<p>编号的好处是稳定：规则可以迭代，文档和测试都围绕编号来写，不会因为改了提示文案就找不到对应关系。</p>
+<h3 id="测试先行"><a href="#测试先行" class="headerlink" title="测试先行"></a>测试先行</h3><p>规则类工具最怕误报和漏报。项目目前有 20 个单元测试，每条规则都有正例和反例。</p>
+<h3 id="CI-兜底"><a href="#CI-兜底" class="headerlink" title="CI 兜底"></a>CI 兜底</h3><p>仓库接了 GitHub Actions，每次 push 自动跑测试。改规则的时候不用手动担心「是不是把别的规则弄坏了」。</p>
+<h2 id="现在和接下来"><a href="#现在和接下来" class="headerlink" title="现在和接下来"></a>现在和接下来</h2><ul>
+<li>支持按规则过滤：<code>--rule W001</code></li>
+<li>用 <code>pyproject.toml</code> 打包，做成可以 <code>pip install</code> 的工具</li>
+<li>补上 MIT LICENSE</li>
+</ul>
+<p>项目在 GitHub：<a href="https://github.com/SuellenQwQ/bug-hunting-kit">SuellenQwQ&#x2F;bug-hunting-kit</a></p>
+<p>如果你也对静态扫描感兴趣，欢迎一起补规则。</p>
+]]></content>
+      <categories>
+        <category>项目</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>安全</tag>
+        <tag>项目</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>给大家看看我 gal only 的摊位（）</title>
+    <url>/posts/gal-only-booth/</url>
+    <content><![CDATA[<p>给大家看看我 gal only 的摊位（）</p>
+<p>总共 47 只 fufu。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>日常</tag>
+        <tag>漫展</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>博客开张：你好，世界</title>
+    <url>/posts/hello-blog/</url>
+    <content><![CDATA[<p>折腾了一下午，这个属于我的小站终于搭起来了。</p>
+<span id="more"></span>
+
+<h2 id="为什么想建一个博客"><a href="#为什么想建一个博客" class="headerlink" title="为什么想建一个博客"></a>为什么想建一个博客</h2><p>一直觉得，写下来的东西才真正属于自己。平时鼓捣的代码、踩过的坑、看过的番，散落在聊天记录和收藏夹里，过一阵就找不到了。</p>
+<p>所以有了这个地方：一个可以慢慢更新的角落，不追热点，也不赶进度。</p>
+<h2 id="这个站是怎么搭的"><a href="#这个站是怎么搭的" class="headerlink" title="这个站是怎么搭的"></a>这个站是怎么搭的</h2><p>技术栈很简单：</p>
+<ul>
+<li><a href="https://hexo.io/">Hexo 8</a> 生成静态页面</li>
+<li><a href="https://butterfly.js.org/">Butterfly 5</a> 主题，左侧栏 + 暗色模式</li>
+<li>字体图标等静态资源全部本地化，不依赖第三方 CDN</li>
+</ul>
+<p>以后写新文章只要一条命令：</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo new <span class="string">&quot;文章标题&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>写完在本地预览：</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo server</span><br></pre></td></tr></table></figure>
+
+<h2 id="接下来"><a href="#接下来" class="headerlink" title="接下来"></a>接下来</h2><ul>
+<li>把已经做的小项目写出来：<code>galgame-picker</code>、<code>bug-hunting-kit</code></li>
+<li>记录预科学习和申请的事</li>
+<li>慢慢装修这个站，加一点自己的小心思</li>
+</ul>
+<p>欢迎常来玩。</p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>随笔</tag>
+        <tag>Hexo</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>什么时候有glm的cos服……</title>
+    <url>/posts/glm-cos/</url>
+    <content><![CDATA[<p>什么时候有glm的cos服… 目前都是大肥鱼的看起来</p>
+<p><img src="/img/moments/glm-cos.jpg" alt="glm cos"></p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>日常</tag>
+        <tag>二次元</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>galgame-picker：选择困难症的抽卡器</title>
     <url>/posts/galgame-picker/</url>
     <content><![CDATA[<p>每次打开电脑，面对库里几十部 galgame，我都会陷入长达十分钟的沉思——不是不想玩，是选不出来。</p>
@@ -51,71 +156,6 @@
       <tags>
         <tag>Python</tag>
         <tag>项目</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>博客开张：你好，世界</title>
-    <url>/posts/hello-blog/</url>
-    <content><![CDATA[<p>折腾了一下午，这个属于我的小站终于搭起来了。</p>
-<span id="more"></span>
-
-<h2 id="为什么想建一个博客"><a href="#为什么想建一个博客" class="headerlink" title="为什么想建一个博客"></a>为什么想建一个博客</h2><p>一直觉得，写下来的东西才真正属于自己。平时鼓捣的代码、踩过的坑、看过的番，散落在聊天记录和收藏夹里，过一阵就找不到了。</p>
-<p>所以有了这个地方：一个可以慢慢更新的角落，不追热点，也不赶进度。</p>
-<h2 id="这个站是怎么搭的"><a href="#这个站是怎么搭的" class="headerlink" title="这个站是怎么搭的"></a>这个站是怎么搭的</h2><p>技术栈很简单：</p>
-<ul>
-<li><a href="https://hexo.io/">Hexo 8</a> 生成静态页面</li>
-<li><a href="https://butterfly.js.org/">Butterfly 5</a> 主题，左侧栏 + 暗色模式</li>
-<li>字体图标等静态资源全部本地化，不依赖第三方 CDN</li>
-</ul>
-<p>以后写新文章只要一条命令：</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo new <span class="string">&quot;文章标题&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>写完在本地预览：</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo server</span><br></pre></td></tr></table></figure>
-
-<h2 id="接下来"><a href="#接下来" class="headerlink" title="接下来"></a>接下来</h2><ul>
-<li>把已经做的小项目写出来：<code>galgame-picker</code>、<code>bug-hunting-kit</code></li>
-<li>记录预科学习和申请的事</li>
-<li>慢慢装修这个站，加一点自己的小心思</li>
-</ul>
-<p>欢迎常来玩。</p>
-]]></content>
-      <categories>
-        <category>生活</category>
-      </categories>
-      <tags>
-        <tag>随笔</tag>
-        <tag>Hexo</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>bug-hunting-kit：给自己的代码做一次体检</title>
-    <url>/posts/bug-hunting-kit/</url>
-    <content><![CDATA[<p>写代码久了会发现，很多低级问题总是反复出现：硬编码的密钥、随手 <code>eval</code>、把异常吞掉、用不安全的临时文件……</p>
-<p><code>bug-hunting-kit</code> 想做的事很简单：在运行之前，先把这些危险写法扫出来。</p>
-<span id="more"></span>
-
-<h2 id="设计思路"><a href="#设计思路" class="headerlink" title="设计思路"></a>设计思路</h2><h3 id="用编号管理规则"><a href="#用编号管理规则" class="headerlink" title="用编号管理规则"></a>用编号管理规则</h3><p>每条规则都有固定的编号（目前是 <code>W001</code>–<code>W006</code>），输出时直接告诉你命中的是哪一条：</p>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">W001  high   src/config.py:12  疑似硬编码密钥</span><br><span class="line">W003  medium src/utils.py:88   使用了 eval()</span><br></pre></td></tr></table></figure>
-
-<p>编号的好处是稳定：规则可以迭代，文档和测试都围绕编号来写，不会因为改了提示文案就找不到对应关系。</p>
-<h3 id="测试先行"><a href="#测试先行" class="headerlink" title="测试先行"></a>测试先行</h3><p>规则类工具最怕误报和漏报。项目目前有 20 个单元测试，每条规则都有正例和反例。</p>
-<h3 id="CI-兜底"><a href="#CI-兜底" class="headerlink" title="CI 兜底"></a>CI 兜底</h3><p>仓库接了 GitHub Actions，每次 push 自动跑测试。改规则的时候不用手动担心「是不是把别的规则弄坏了」。</p>
-<h2 id="现在和接下来"><a href="#现在和接下来" class="headerlink" title="现在和接下来"></a>现在和接下来</h2><ul>
-<li>支持按规则过滤：<code>--rule W001</code></li>
-<li>用 <code>pyproject.toml</code> 打包，做成可以 <code>pip install</code> 的工具</li>
-<li>补上 MIT LICENSE</li>
-</ul>
-<p>项目在 GitHub：<a href="https://github.com/SuellenQwQ/bug-hunting-kit">SuellenQwQ&#x2F;bug-hunting-kit</a></p>
-<p>如果你也对静态扫描感兴趣，欢迎一起补规则。</p>
-]]></content>
-      <categories>
-        <category>项目</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>项目</tag>
-        <tag>安全</tag>
       </tags>
   </entry>
 </search>
