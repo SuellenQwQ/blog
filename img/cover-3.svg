@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1b26"/>
+      <stop offset="0.45" stop-color="#174b52"/>
+      <stop offset="0.78" stop-color="#3f8d88"/>
+      <stop offset="1" stop-color="#7fcabd"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#eafff8" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#eafff8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#dawn)"/>
+
+  <!-- sun -->
+  <circle cx="330" cy="250" r="220" fill="url(#sunGlow)"/>
+  <circle cx="330" cy="250" r="105" fill="#eafff8" opacity="0.92"/>
+
+  <!-- clouds -->
+  <g fill="#0f333c" opacity="0.35">
+    <ellipse cx="900" cy="210" rx="220" ry="24"/>
+    <ellipse cx="820" cy="196" rx="130" ry="18"/>
+    <ellipse cx="620" cy="300" rx="170" ry="18"/>
+  </g>
+
+  <!-- birds -->
+  <g fill="none" stroke="#0d2630" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <path d="M760 250q12-12 24 0q12-12 24 0"/>
+    <path d="M850 300q9-9 18 0q9-9 18 0"/>
+    <path d="M700 330q8-8 16 0q8-8 16 0"/>
+  </g>
+
+  <!-- mountains -->
+  <path d="M0 470L180 340L320 430L470 320L640 460L800 360L960 450L1110 360L1200 420V675H0Z" fill="#2a6b6b" opacity="0.55"/>
+  <path d="M0 520L150 430L300 500L430 410L600 520L760 440L920 520L1080 450L1200 500V675H0Z" fill="#1d4f55" opacity="0.85"/>
+  <path d="M0 585L180 520L340 575L520 505L700 580L880 520L1060 585L1200 540V675H0Z" fill="#123841"/>
+
+  <!-- mist -->
+  <ellipse cx="700" cy="500" rx="520" ry="30" fill="#dff8f2" opacity="0.08"/>
+
+  <text x="64" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="26" letter-spacing="10" fill="#ffffff" opacity="0.45">SUELLEN</text>
+</svg>

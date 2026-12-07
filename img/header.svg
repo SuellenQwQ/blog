@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#120e1f"/>
+      <stop offset="0.55" stop-color="#2b1f45"/>
+      <stop offset="1" stop-color="#4a2b55"/>
+    </linearGradient>
+    <radialGradient id="pink" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fb7299" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#fb7299" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7a5bd6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7a5bd6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1440" height="400" fill="url(#bg)"/>
+
+  <ellipse cx="260" cy="360" rx="520" ry="240" fill="url(#pink)"/>
+  <ellipse cx="1180" cy="300" rx="460" ry="220" fill="url(#violet)"/>
+
+  <g fill="#ffffff">
+    <circle cx="160" cy="70" r="2.2" opacity="0.75"/>
+    <circle cx="330" cy="130" r="1.8" opacity="0.5"/>
+    <circle cx="520" cy="60" r="2" opacity="0.6"/>
+    <circle cx="700" cy="110" r="1.6" opacity="0.45"/>
+    <circle cx="880" cy="50" r="2.2" opacity="0.7"/>
+    <circle cx="1040" cy="120" r="1.8" opacity="0.5"/>
+    <circle cx="1230" cy="70" r="2" opacity="0.65"/>
+    <circle cx="1360" cy="150" r="1.6" opacity="0.45"/>
+    <circle cx="240" cy="230" r="1.6" opacity="0.35"/>
+    <circle cx="1150" cy="220" r="1.8" opacity="0.4"/>
+  </g>
+  <g fill="#ffd9e6">
+    <path d="M420 190l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity="0.55"/>
+    <path d="M960 160l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" opacity="0.5"/>
+  </g>
+
+  <path d="M0 400L180 330L340 376L520 316L700 384L880 330L1060 386L1240 330L1440 382V400Z" fill="#0d0a16" opacity="0.85"/>
+</svg>

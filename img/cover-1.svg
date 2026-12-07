@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1633"/>
+      <stop offset="0.38" stop-color="#4a2f60"/>
+      <stop offset="0.66" stop-color="#a34f6c"/>
+      <stop offset="0.84" stop-color="#e8836f"/>
+      <stop offset="1" stop-color="#ffbe7d"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1a3d"/>
+      <stop offset="1" stop-color="#120d1d"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd9a8" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <circle cx="120" cy="90" r="2.5" fill="#ffffff" opacity="0.7"/>
+  <circle cx="260" cy="150" r="2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="960" cy="70" r="2.5" fill="#ffffff" opacity="0.65"/>
+  <circle cx="1080" cy="160" r="2" fill="#ffe9d6" opacity="0.6"/>
+  <circle cx="760" cy="120" r="1.8" fill="#ffffff" opacity="0.45"/>
+  <circle cx="420" cy="70" r="1.8" fill="#ffffff" opacity="0.4"/>
+
+  <!-- sun -->
+  <circle cx="600" cy="470" r="230" fill="url(#sunGlow)"/>
+  <circle cx="600" cy="470" r="118" fill="#ffe4bd" opacity="0.95"/>
+
+  <!-- clouds -->
+  <g fill="#3a2448" opacity="0.4">
+    <ellipse cx="300" cy="300" rx="190" ry="30"/>
+    <ellipse cx="380" cy="286" rx="120" ry="24"/>
+    <ellipse cx="930" cy="350" rx="210" ry="28"/>
+    <ellipse cx="860" cy="334" rx="130" ry="22"/>
+  </g>
+  <g fill="#ffc9a1" opacity="0.22">
+    <ellipse cx="600" cy="410" rx="240" ry="16"/>
+    <ellipse cx="540" cy="438" rx="160" ry="12"/>
+  </g>
+
+  <!-- sea -->
+  <rect x="0" y="520" width="1200" height="155" fill="url(#sea)"/>
+  <ellipse cx="600" cy="552" rx="170" ry="14" fill="#ffcf9b" opacity="0.2"/>
+  <ellipse cx="600" cy="584" rx="230" ry="10" fill="#ffcf9b" opacity="0.12"/>
+  <ellipse cx="600" cy="614" rx="300" ry="8" fill="#ffcf9b" opacity="0.08"/>
+
+  <!-- side silhouettes -->
+  <path d="M0 520 L120 470 L210 500 L300 466 L400 512 L400 675 L0 675 Z" fill="#150e22" opacity="0.85"/>
+  <path d="M1200 520 L1090 462 L980 498 L880 470 L790 516 L790 675 L1200 675 Z" fill="#150e22" opacity="0.85"/>
+
+  <text x="64" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="26" letter-spacing="10" fill="#ffffff" opacity="0.45">SUELLEN</text>
+</svg>

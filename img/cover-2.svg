@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0f24"/>
+      <stop offset="0.5" stop-color="#241a44"/>
+      <stop offset="1" stop-color="#4a2a5e"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe9c4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#night)"/>
+
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="140" cy="120" r="2.2" opacity="0.8"/>
+    <circle cx="240" cy="230" r="1.6" opacity="0.5"/>
+    <circle cx="330" cy="90" r="2" opacity="0.65"/>
+    <circle cx="430" cy="190" r="1.5" opacity="0.45"/>
+    <circle cx="520" cy="70" r="2.2" opacity="0.7"/>
+    <circle cx="660" cy="160" r="1.6" opacity="0.5"/>
+    <circle cx="760" cy="60" r="2" opacity="0.6"/>
+    <circle cx="860" cy="250" r="1.6" opacity="0.45"/>
+    <circle cx="1060" cy="110" r="2.2" opacity="0.7"/>
+    <circle cx="1130" cy="260" r="1.6" opacity="0.5"/>
+    <circle cx="980" cy="330" r="1.8" opacity="0.4"/>
+    <circle cx="180" cy="330" r="1.8" opacity="0.4"/>
+  </g>
+  <g fill="#ffd9e6">
+    <path d="M90 220l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity="0.6"/>
+    <path d="M1130 180l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" opacity="0.5"/>
+  </g>
+
+  <!-- shooting star -->
+  <line x1="220" y1="120" x2="330" y2="170" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <line x1="220" y1="120" x2="270" y2="142" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.25"/>
+
+  <!-- moon -->
+  <circle cx="900" cy="170" r="170" fill="url(#moonGlow)"/>
+  <circle cx="900" cy="170" r="86" fill="#ffefcf"/>
+  <circle cx="870" cy="146" r="14" fill="#f2ddb8" opacity="0.5"/>
+  <circle cx="926" cy="196" r="10" fill="#f2ddb8" opacity="0.45"/>
+  <circle cx="928" cy="140" r="7" fill="#f2ddb8" opacity="0.4"/>
+
+  <!-- mist -->
+  <ellipse cx="600" cy="470" rx="480" ry="46" fill="#ffffff" opacity="0.04"/>
+  <ellipse cx="420" cy="500" rx="320" ry="34" fill="#ffffff" opacity="0.04"/>
+
+  <!-- torii -->
+  <g fill="#140f1f">
+    <path d="M380 372q220-38 440 0l0 30q-220-36-440 0z"/>
+    <rect x="404" y="424" width="392" height="22" rx="10"/>
+    <rect x="472" y="402" width="28" height="210" rx="8"/>
+    <rect x="700" y="402" width="28" height="210" rx="8"/>
+    <rect x="586" y="410" width="28" height="34" rx="6"/>
+  </g>
+
+  <!-- ground -->
+  <path d="M0 570q300-40 600 0t600 0v105H0z" fill="#0d0a16"/>
+  <path d="M0 610q300-24 600 0t600 0v65H0z" fill="#080611"/>
+
+  <text x="936" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="26" letter-spacing="10" fill="#ffffff" opacity="0.45">SUELLEN</text>
+</svg>

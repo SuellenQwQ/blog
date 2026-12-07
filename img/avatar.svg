@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="32%" cy="22%" r="95%">
+      <stop offset="0" stop-color="#43315f"/>
+      <stop offset="0.55" stop-color="#251c3a"/>
+      <stop offset="1" stop-color="#141020"/>
+    </radialGradient>
+    <linearGradient id="ghost" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e7e3f4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fb7299" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fb7299" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#bg)"/>
+
+  <!-- stars -->
+  <circle cx="42" cy="58" r="2.5" fill="#ffffff" opacity="0.8"/>
+  <circle cx="206" cy="42" r="2" fill="#ffffff" opacity="0.6"/>
+  <circle cx="226" cy="104" r="2.5" fill="#ffd9e6" opacity="0.8"/>
+  <circle cx="30" cy="150" r="2" fill="#ffffff" opacity="0.5"/>
+  <circle cx="198" cy="208" r="2" fill="#ffffff" opacity="0.55"/>
+  <path d="M52 96l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#ffd9e6" opacity="0.75"/>
+  <path d="M214 150l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" fill="#ffffff" opacity="0.55"/>
+
+  <!-- glow -->
+  <circle cx="128" cy="140" r="92" fill="url(#glow)"/>
+
+  <!-- ghost body -->
+  <path d="M128 46c-40 0-62 30-62 66v78c0 6 5 9 10 5l10-8c4-3 8-3 12 0l12 9c4 3 9 3 13 0l12-9c4-3 8-3 12 0l12 9c4 3 9 3 13 0l12-9c4-3 8-3 12 0l10 8c5 4 10 1 10-5v-78c0-36-22-66-62-66z" fill="url(#ghost)"/>
+
+  <!-- eyes -->
+  <ellipse cx="105" cy="118" rx="7" ry="11" fill="#26233a"/>
+  <ellipse cx="151" cy="118" rx="7" ry="11" fill="#26233a"/>
+  <circle cx="107.5" cy="113.5" r="2.6" fill="#ffffff"/>
+  <circle cx="153.5" cy="113.5" r="2.6" fill="#ffffff"/>
+
+  <!-- blush -->
+  <circle cx="88" cy="137" r="9" fill="#fb7299" opacity="0.5"/>
+  <circle cx="168" cy="137" r="9" fill="#fb7299" opacity="0.5"/>
+
+  <!-- mouth -->
+  <path d="M118 132q10 10 20 0" fill="none" stroke="#26233a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- star hairpin -->
+  <path d="M180 50l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#fb7299"/>
+  <circle cx="180" cy="68" r="3" fill="#ffe3ec"/>
+</svg>
