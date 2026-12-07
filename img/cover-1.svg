@@ -50,8 +50,8 @@
   <ellipse cx="600" cy="614" rx="300" ry="8" fill="#ffcf9b" opacity="0.08"/>
 
   <!-- side silhouettes -->
-  <path d="M0 520 L120 470 L210 500 L300 466 L400 512 L400 675 L0 675 Z" fill="#150e22" opacity="0.85"/>
-  <path d="M1200 520 L1090 462 L980 498 L880 470 L790 516 L790 675 L1200 675 Z" fill="#150e22" opacity="0.85"/>
+  <path d="M0 520 L120 470 L210 500 L300 466 L400 512 Q470 560 560 675 L0 675 Z" fill="#150e22" opacity="0.85"/>
+  <path d="M1200 520 L1090 462 L980 498 L880 470 L790 516 Q720 562 640 675 L1200 675 Z" fill="#150e22" opacity="0.85"/>
 
   <text x="64" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="26" letter-spacing="10" fill="#ffffff" opacity="0.45">SUELLEN</text>
 </svg>
