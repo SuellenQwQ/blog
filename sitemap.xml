@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://suellen.me/posts/galstar/</loc>
+    
+    <lastmod>2026-12-08</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://suellen.me/link/</loc>
     
     <lastmod>2026-12-07</lastmod>
@@ -108,13 +117,6 @@
   </url>
   
   <url>
-    <loc>https://suellen.me/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://suellen.me/tags/Python/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -136,7 +138,28 @@
   </url>
   
   <url>
-    <loc>https://suellen.me/tags/%E6%BC%AB%E5%B1%95/</loc>
+    <loc>https://suellen.me/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/Galgame/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/Electron/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/TypeScript/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -151,6 +174,13 @@
   
   <url>
     <loc>https://suellen.me/tags/Hexo/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E6%BC%AB%E5%B1%95/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
