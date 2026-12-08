@@ -34,24 +34,24 @@
     <circle cx="1120" cy="300" r="1.5" opacity="0.35"/>
     <circle cx="180" cy="420" r="1.8" opacity="0.4"/>
     <circle cx="1040" cy="430" r="1.6" opacity="0.4"/>
+    <circle cx="700" cy="120" r="1.4" opacity="0.35"/>
+    <circle cx="520" cy="520" r="1.6" opacity="0.35"/>
   </g>
   <g fill="#ffd9e6">
     <path d="M220 300l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity="0.55"/>
     <path d="M1010 250l2.5 6.5 6.5 2.5-6.5 2.5-2.5 6.5-2.5-6.5-6.5-2.5 6.5-2.5z" opacity="0.5"/>
+    <path d="M880 470l2 5.5 5.5 2-5.5 2-2 5.5-2-5.5-5.5-2 5.5-2z" opacity="0.4"/>
   </g>
 
-  <circle cx="600" cy="345" r="250" fill="none" stroke="#8ea9e8" stroke-opacity="0.12" stroke-width="1.5"/>
-  <circle cx="600" cy="345" r="215" fill="none" stroke="#fb7299" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="600" cy="300" r="250" fill="none" stroke="#8ea9e8" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="600" cy="300" r="215" fill="none" stroke="#fb7299" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="600" cy="300" r="180" fill="none" stroke="#8ea9e8" stroke-opacity="0.08" stroke-width="1"/>
 
-  <path d="M600 128l13 46 46 13-46 13-13 46-13-46-46-13 46-13z" fill="url(#star)" opacity="0.95"/>
-  <circle cx="600" cy="187" r="4" fill="#ffffff" opacity="0.85"/>
+  <path d="M600 145l22 88 88 22-88 22-22 88-22-88-88-22 88-22z" fill="url(#star)" opacity="0.95"/>
+  <circle cx="600" cy="255" r="6" fill="#ffffff" opacity="0.9"/>
 
-  <text x="600" y="382" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="96" font-weight="700" letter-spacing="6" fill="#ffffff">GalStar</text>
-  <text x="600" y="438" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="25" letter-spacing="2" fill="#c7d5f5">Galgame 资源中转下载器 · 现代化游戏库启动器</text>
-
-  <line x1="440" y1="486" x2="760" y2="486" stroke="#8ea9e8" stroke-opacity="0.25" stroke-width="1"/>
-  <text x="600" y="530" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="17" letter-spacing="4" fill="#8fa3d9">ELECTRON · REACT · TYPESCRIPT · SQLITE</text>
-
-  <rect x="512" y="566" width="176" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#8ea9e8" stroke-opacity="0.25"/>
-  <text x="600" y="591" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="16" letter-spacing="2" fill="#dbe6ff">v0.1.0 · Windows x64</text>
+  <circle cx="600" cy="50" r="3.5" fill="#bcd4ff" opacity="0.55"/>
+  <circle cx="600" cy="550" r="3.5" fill="#fb7299" opacity="0.5"/>
+  <circle cx="350" cy="300" r="3" fill="#bcd4ff" opacity="0.4"/>
+  <circle cx="850" cy="300" r="3" fill="#ffd9e6" opacity="0.4"/>
 </svg>
