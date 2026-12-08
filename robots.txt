@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suellen.me/sitemap.xml
