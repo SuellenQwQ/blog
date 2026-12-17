@@ -2,7 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://suellen.me/projects/</loc>
+    <loc>https://suellen.me/posts/xiamen-shijue-xiaoshuo-only/</loc>
+    
+    <lastmod>2026-12-17</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/posts/aitrain-xiamen-changsha/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -20,18 +29,18 @@
   </url>
   
   <url>
-    <loc>https://suellen.me/posts/galgame-picker/</loc>
+    <loc>https://suellen.me/projects/</loc>
     
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://suellen.me/posts/aitrain-xiamen-changsha/</loc>
+    <loc>https://suellen.me/posts/galgame-picker/</loc>
     
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -128,35 +137,14 @@
 
   
   <url>
-    <loc>https://suellen.me/tags/%E7%88%B1%E4%B8%8A%E7%81%AB%E8%BD%A6/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://suellen.me/tags/%E6%BC%AB%E5%B1%95/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://suellen.me/tags/%E6%B4%BB%E5%8A%A8/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://suellen.me/tags/%E8%BD%AC%E5%8F%91%E6%8A%BD%E5%A5%96/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://suellen.me/tags/%E6%97%A5%E5%B8%B8/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -170,13 +158,6 @@
   </url>
   
   <url>
-    <loc>https://suellen.me/tags/%E9%A1%B9%E7%9B%AE/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://suellen.me/tags/%E5%AE%89%E5%85%A8/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -184,7 +165,63 @@
   </url>
   
   <url>
-    <loc>https://suellen.me/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/</loc>
+    <loc>https://suellen.me/tags/%E9%A1%B9%E7%9B%AE/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E6%BC%AB%E5%B1%95/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E5%8E%A6%E9%97%A8%E8%A7%86%E8%A7%89%E5%B0%8F%E8%AF%B4only/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E5%8E%A6%E9%97%A8%E9%A6%96%E5%B1%8A%E8%A7%86%E8%A7%89%E5%B0%8F%E8%AF%B4only/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E5%8E%A6%E9%97%A8%E6%BC%AB%E5%B1%95/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E7%88%B1%E4%B8%8A%E7%81%AB%E8%BD%A6/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E5%85%AB%E5%85%AD%E7%94%9F%E6%97%A5%E4%BC%9A/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E8%A7%86%E8%A7%89%E5%B0%8F%E8%AF%B4/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/tags/%E8%BD%AC%E5%8F%91%E6%8A%BD%E5%A5%96/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -228,13 +265,6 @@
 
   
   <url>
-    <loc>https://suellen.me/categories/%E6%B4%BB%E5%8A%A8/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://suellen.me/categories/%E7%94%9F%E6%B4%BB/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -243,6 +273,13 @@
   
   <url>
     <loc>https://suellen.me/categories/%E9%A1%B9%E7%9B%AE/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://suellen.me/categories/%E6%B4%BB%E5%8A%A8/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
