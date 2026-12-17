@@ -11,7 +11,7 @@
   </url>
   
   <url>
-    <loc>https://suellen.me/projects/</loc>
+    <loc>https://suellen.me/about/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -20,7 +20,7 @@
   </url>
   
   <url>
-    <loc>https://suellen.me/about/</loc>
+    <loc>https://suellen.me/projects/</loc>
     
     <lastmod>2026-12-17</lastmod>
     
@@ -163,6 +163,13 @@
   </url>
   
   <url>
+    <loc>https://suellen.me/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://suellen.me/tags/Galgame/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -192,13 +199,6 @@
   
   <url>
     <loc>https://suellen.me/tags/Hexo/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://suellen.me/tags/%E4%BA%8C%E6%AC%A1%E5%85%83/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

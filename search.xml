@@ -46,6 +46,92 @@
       </tags>
   </entry>
   <entry>
+    <title>付费在福州cp打工</title>
+    <url>/posts/fuzhou-cp-work/</url>
+    <content><![CDATA[<p>付费在福州cp打工。</p>
+<p><img src="/img/moments/fuzhou-cp-1.jpg" alt="福州 CP 摊位一"></p>
+<p><img src="/img/moments/fuzhou-cp-2.jpg" alt="福州 CP 摊位二"></p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>日常</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>galgame-picker：选择困难症的抽卡器</title>
+    <url>/posts/galgame-picker/</url>
+    <content><![CDATA[<p>每次打开电脑，面对库里几十部 galgame，我都会陷入长达十分钟的沉思——不是不想玩，是选不出来。</p>
+<p>于是有了 <code>galgame-picker</code>：一个很小的 Python 工具，把候选名单丢进去，剩下的交给命运。</p>
+<span id="more"></span>
+
+<h2 id="它现在能做什么"><a href="#它现在能做什么" class="headerlink" title="它现在能做什么"></a>它现在能做什么</h2><ul>
+<li>读取 <code>games.json</code> 游戏列表，支持一次抽一部或多部，也可以按 <code>--tag</code> 过滤</li>
+<li><code>--new</code> 只从还没玩过的作品里抽，<code>--done &lt;title&gt;</code> 通关后一键记入 <code>played.json</code></li>
+<li><code>--list</code> 和 <code>--stats</code> 随时查看库存与已玩 &#x2F; 未玩统计</li>
+<li>配套 <code>unittest</code> 测试套件，代码轻量，改起来毫无负担</li>
+</ul>
+<h2 id="路线图"><a href="#路线图" class="headerlink" title="路线图"></a>路线图</h2><table>
+<thead>
+<tr>
+<th>功能</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>基础随机抽取（多抽 &#x2F; <code>--tag</code> 标签筛选）</td>
+<td>✅ 已完成</td>
+</tr>
+<tr>
+<td><code>--done &lt;title&gt;</code> 标记已玩（写入 <code>played.json</code>）</td>
+<td>✅ 已完成</td>
+</tr>
+<tr>
+<td><code>--new</code> 只抽未玩过的游戏</td>
+<td>✅ 已完成</td>
+</tr>
+<tr>
+<td><code>--list</code> &#x2F; <code>--stats</code> 查看列表和统计</td>
+<td>✅ 已完成</td>
+</tr>
+<tr>
+<td>单元测试 + MIT LICENSE</td>
+<td>✅ 已完成</td>
+</tr>
+<tr>
+<td>权重随机（按想玩的优先级）</td>
+<td>🚧 计划中</td>
+</tr>
+</tbody></table>
+<h2 id="为什么不用网页轮盘"><a href="#为什么不用网页轮盘" class="headerlink" title="为什么不用网页轮盘"></a>为什么不用网页轮盘</h2><p>网页轮盘确实方便，但每次都要打开浏览器、复制粘贴列表，抽完还容易点进别的标签页一去不回。</p>
+<p>命令行就很好：一条命令，抽完就开游戏。</p>
+<h2 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h2><p>项目在 GitHub：<a href="https://github.com/SuellenQwQ/galgame-picker">SuellenQwQ&#x2F;galgame-picker</a></p>
+<p>核心命令行功能和单元测试目前都已经补齐了，接下来打算再加一个按想玩优先级的权重随机。如果你也在乎「今天玩什么」这件事，欢迎来提 issue。</p>
+]]></content>
+      <categories>
+        <category>项目</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>项目</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>什么时候有glm的cos服……</title>
+    <url>/posts/glm-cos/</url>
+    <content><![CDATA[<p>什么时候有glm的cos服… 目前都是大肥鱼的看起来</p>
+<p><img src="/img/moments/glm-cos.jpg" alt="glm cos"></p>
+]]></content>
+      <categories>
+        <category>生活</category>
+      </categories>
+      <tags>
+        <tag>日常</tag>
+        <tag>二次元</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>GalStar：把找资源、解压、转区、存档串成一条线</title>
     <url>/posts/galstar/</url>
     <content><![CDATA[<img src="/img/galstar-icon.png" class="no-lightbox" alt="GalStar" width="120" style="display:block;margin:0 auto 1.5rem;" />
@@ -125,64 +211,6 @@
       </tags>
   </entry>
   <entry>
-    <title>galgame-picker：选择困难症的抽卡器</title>
-    <url>/posts/galgame-picker/</url>
-    <content><![CDATA[<p>每次打开电脑，面对库里几十部 galgame，我都会陷入长达十分钟的沉思——不是不想玩，是选不出来。</p>
-<p>于是有了 <code>galgame-picker</code>：一个很小的 Python 工具，把候选名单丢进去，剩下的交给命运。</p>
-<span id="more"></span>
-
-<h2 id="它现在能做什么"><a href="#它现在能做什么" class="headerlink" title="它现在能做什么"></a>它现在能做什么</h2><ul>
-<li>读取 <code>games.json</code> 游戏列表，支持一次抽一部或多部，也可以按 <code>--tag</code> 过滤</li>
-<li><code>--new</code> 只从还没玩过的作品里抽，<code>--done &lt;title&gt;</code> 通关后一键记入 <code>played.json</code></li>
-<li><code>--list</code> 和 <code>--stats</code> 随时查看库存与已玩 &#x2F; 未玩统计</li>
-<li>配套 <code>unittest</code> 测试套件，代码轻量，改起来毫无负担</li>
-</ul>
-<h2 id="路线图"><a href="#路线图" class="headerlink" title="路线图"></a>路线图</h2><table>
-<thead>
-<tr>
-<th>功能</th>
-<th>状态</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>基础随机抽取（多抽 &#x2F; <code>--tag</code> 标签筛选）</td>
-<td>✅ 已完成</td>
-</tr>
-<tr>
-<td><code>--done &lt;title&gt;</code> 标记已玩（写入 <code>played.json</code>）</td>
-<td>✅ 已完成</td>
-</tr>
-<tr>
-<td><code>--new</code> 只抽未玩过的游戏</td>
-<td>✅ 已完成</td>
-</tr>
-<tr>
-<td><code>--list</code> &#x2F; <code>--stats</code> 查看列表和统计</td>
-<td>✅ 已完成</td>
-</tr>
-<tr>
-<td>单元测试 + MIT LICENSE</td>
-<td>✅ 已完成</td>
-</tr>
-<tr>
-<td>权重随机（按想玩的优先级）</td>
-<td>🚧 计划中</td>
-</tr>
-</tbody></table>
-<h2 id="为什么不用网页轮盘"><a href="#为什么不用网页轮盘" class="headerlink" title="为什么不用网页轮盘"></a>为什么不用网页轮盘</h2><p>网页轮盘确实方便，但每次都要打开浏览器、复制粘贴列表，抽完还容易点进别的标签页一去不回。</p>
-<p>命令行就很好：一条命令，抽完就开游戏。</p>
-<h2 id="代码"><a href="#代码" class="headerlink" title="代码"></a>代码</h2><p>项目在 GitHub：<a href="https://github.com/SuellenQwQ/galgame-picker">SuellenQwQ&#x2F;galgame-picker</a></p>
-<p>核心命令行功能和单元测试目前都已经补齐了，接下来打算再加一个按想玩优先级的权重随机。如果你也在乎「今天玩什么」这件事，欢迎来提 issue。</p>
-]]></content>
-      <categories>
-        <category>项目</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>项目</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>博客开张：你好，世界</title>
     <url>/posts/hello-blog/</url>
     <content><![CDATA[<p>折腾了一下午，这个属于我的小站终于搭起来了。</p>
@@ -215,34 +243,6 @@
       <tags>
         <tag>随笔</tag>
         <tag>Hexo</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>付费在福州cp打工</title>
-    <url>/posts/fuzhou-cp-work/</url>
-    <content><![CDATA[<p>付费在福州cp打工。</p>
-<p><img src="/img/moments/fuzhou-cp-1.jpg" alt="福州 CP 摊位一"></p>
-<p><img src="/img/moments/fuzhou-cp-2.jpg" alt="福州 CP 摊位二"></p>
-]]></content>
-      <categories>
-        <category>生活</category>
-      </categories>
-      <tags>
-        <tag>日常</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>什么时候有glm的cos服……</title>
-    <url>/posts/glm-cos/</url>
-    <content><![CDATA[<p>什么时候有glm的cos服… 目前都是大肥鱼的看起来</p>
-<p><img src="/img/moments/glm-cos.jpg" alt="glm cos"></p>
-]]></content>
-      <categories>
-        <category>生活</category>
-      </categories>
-      <tags>
-        <tag>日常</tag>
-        <tag>二次元</tag>
       </tags>
   </entry>
   <entry>
